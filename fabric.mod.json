@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "onxons_race_to_1b",
+	"version": "${version}",
+	"name": "Onxon's Race to 1B",
+	"description": "DonutSMP race-to-one-billion dashboard with live balance, top payments and celebration effects.",
+	"authors": [
+		"Onxon"
+	],
+	"license": "All rights reserved",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.onxon.race1b.RaceTo1BMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
